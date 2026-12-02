@@ -48,6 +48,15 @@ ideas:
     links:
       - https://chatgpt.com/c/6a3260b8-1398-83ed-9394-0d782d487e1f
 
+2027:
+  - dwx:
+      url: https://sessionize.com/dwx-2027/
+      from: 2027-06-28
+      till: 2027-07-01
+      deadline: 2027-01-10
+      location: Mannheim
+      submitted:
+      talks:
 2026:
   - mddevdays:
       url: https://www.md-devdays.de/call-for-papers
