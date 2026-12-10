@@ -34,7 +34,6 @@
   - Februar:
     - host: bobkonf
       title: "Continuations, Tail Calls und Threads – Immer Ärger mit dem Stack"
-      lang: en
       date: 2027-02-26
       link: https://bobkonf.de/2027/en/
       co-speaker: Michael Sperber, Active Group GmbH
@@ -55,11 +54,6 @@
       date: 2026-12-10
       location: Darmstadt
       link: https://www.jug-da.de/2026/12/Bausteinsicht/
-    - host: punsch
-      id: diagramsai1
-      date: 2026-12-07
-      link: https://www.embarc.de/architektur-punsch/#t51
-      slides: https://embarc-downloads.s3.eu-central-1.amazonaws.com/archpunsch/2026/Falk-Sippach-KI+kann+Diagramme.+Kann+sie+auch+Architektur.pdf
     - host: ittage
       id: java2627
       date: 2026-12-09
@@ -68,6 +62,11 @@
       id: valueclasses1
       date: 2026-12-09
       link: https://ittage.informatik-aktuell.de/programm/2026/value-classes-java-bereitet-sich-auf-ki-workloads-vor.html
+    - host: punsch
+      id: diagramsai1
+      date: 2026-12-07
+      link: https://www.embarc.de/architektur-punsch/#t51
+      slides: https://embarc-downloads.s3.eu-central-1.amazonaws.com/archpunsch/2026/Falk-Sippach-KI+kann+Diagramme.+Kann+sie+auch+Architektur.pdf
   - November:
     - conference: betterCode() Java 26
       id: modernjava1w
@@ -241,17 +240,17 @@
       id: java25
       date: 2025-12-09
       link: https://www.ittage.informatik-aktuell.de/programm/2025/30-jahre-java-die-neuerungen-in-java-21-bis-25.html
+    - host: ittage
+      id: busted1
+      date: 2025-12-09
+      link: https://www.ittage.informatik-aktuell.de/programm/2025/busted-mythen-und-legenden-der-softwarearchitektur.html
+      slides: https://www.embarc.de/ittage25-myth-busters/
     - host: punsch
       id: archmodernization1
       date: 2025-12-08
       link: https://www.embarc.de/architektur-punsch-2025/#t71
       slides: https://embarc-downloads.s3.eu-central-1.amazonaws.com/arcpunsch2025/Falk-Sippach-Der+modulare+Monolith.pdf
       video: https://youtu.be/YPt9vhqv8og
-    - host: ittage
-      id: busted1
-      date: 2025-12-09
-      link: https://www.ittage.informatik-aktuell.de/programm/2025/busted-mythen-und-legenden-der-softwarearchitektur.html
-      slides: https://www.embarc.de/ittage25-myth-busters/
   - November:
     - conference: JUG Thüringen
       id: emergentarch
