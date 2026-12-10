@@ -33,9 +33,10 @@
       link: https://meine.doag.org/events/javaland/2027/agenda/#agendaId.9409
   - Februar:
     - host: bobkonf
-      id: javavt2
+      title: "Continuations, Tail Calls und Threads – Immer Ärger mit dem Stack"
       lang: en
       date: 2027-02-26
+      link: https://bobkonf.de/2027/en/
       co-speaker: Michael Sperber, Active Group GmbH
     - host: oop
       title: "Pecha Kucha: Ich wollte doch nur schnell ... - Refactoring mit der Mikado- anstatt der Domino-Methode"
