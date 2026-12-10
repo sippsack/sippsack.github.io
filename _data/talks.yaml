@@ -37,6 +37,10 @@
       lang: en
       date: 2027-02-26
       co-speaker: Michael Sperber, Active Group GmbH
+    - host: oop
+      title: "Pecha Kucha: Ich wollte doch nur schnell ... - Refactoring mit der Mikado- anstatt der Domino-Methode"
+      date: 2027-02-04
+      link: https://www.oop-konferenz.de/de/programm/konferenzprogramm/details/do-34-1
   - Januar:
     - host: jchampconf
       id: modernjava
